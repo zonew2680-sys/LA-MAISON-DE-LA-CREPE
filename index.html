@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenu(e) à La maison de la crêpe CI</title>
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="style 1.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo-container">
+                <a href="#accueil">
+                    <img src="img/logo.png" alt="Logo Crêperie" class="logo-img">
+                    <span>La Maison de la Crêpe</span>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="#accueil">Accueil</a>
+                <a href="#menu">Menu</a>
+                <a href="#apropos">À Propos</a>
+                <a href="#contact">Contact</a>
+                <button class="order-btn"><a href="https://buy.yango.com/store/ack">Commander</a></button>
+            </div>
+            <div class="mobile-menu">
+                <a href="menu.html">☰</a>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="accueil">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Quand la<span> cuisine </span>devient une <span>signature</span></h1>
+                <p>Chaque recette reflète une vision, un équilibre et un savoir-faire maîtrisé. Une cuisine pensée pour durer !</p>
+            </div>
+            <div class="hero-image">
+                <img src="img/couverture.jpg" alt="Crêpes délicieuses">
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <h2 class="section-title">Pourquoi Nous Choisir ?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🏠</div>
+                <h3>Cadre convivial</h3>
+                <p>Nos crêpes sont préparées quotidiennement avec des recettes bretonnes authentiques</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🚚</div>
+                <h3>Service rapide et attentionné</h3>
+                <p>Le meilleur service : Vitesse et Fiabilité</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⭐</div>
+                <h3>Ingrédients Premium</h3>
+                <p>Nous utilisons uniquement des produits frais et de première qualité</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="products" id="menu">
+        <h2 class="section-title">Notre cuisine</h2>
+
+        <div class="search-container">
+            <div class="search-wrapper">
+                <span class="search-icon">🔍</span>
+                <input type="text" id="searchInput" placeholder="Rechercher un produit..." autocomplete="off">
+                <button class="clear-btn" id="clearBtn">✕</button>
+            </div>
+
+            <div class="quick-filters">
+                <button class="filter-btn" data-filter="all">🍽️ Tous</button>
+                <button class="filter-btn" data-filter="galettes">😋 Galettes</button>
+                <button class="filter-btn" data-filter="crepes">🥞 Crêpes Sucrées</button>
+                <button class="filter-btn" data-filter="glaces">🍦 Glaces</button>
+                <button class="filter-btn" data-filter="desserts">🍰 Desserts</button>
+                <button class="filter-btn" data-filter="boissons">🥤 Boissons</button>
+                <button class="filter-btn" data-filter="salades">🥗 Salades</button>
+                <button class="filter-btn" data-filter="plats">🍽️ Plats</button>
+            </div>
+
+            <div class="results" id="results">
+                <h3>Résultats de recherche</h3>
+                <div id="resultsList"></div>
+            </div>
+        </div>
+
+        <div class="category-section" data-category="galettes">
+            <h2 class="plats">😋 <span>Nos Galettes de blé noires</span></h2>
+            <div class="products-grid">
+                <div class="product-card" data-name="La st Brieuc" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La st Brieuc">
+                    <div class="product-info">
+                        <h3>La st Brieuc</h3>
+                        <p>Noix de St Jacques, fondu de poireaux</p>
+                        <div class="product-price">8400F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/4fbcf43e-5cee-45b4-a7ce-eef461cd4d1f">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La laurientaise" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La laurientaise">
+                    <div class="product-info">
+                        <h3>La laurientaise</h3>
+                        <p>Chèvre, miel, noix concassées et salade</p>
+                        <div class="product-price">6900F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/cf627379-eacc-4bc8-8e2a-dfee05bba2b0">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La guéménée" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La guéménée">
+                    <div class="product-info">
+                        <h3>La guéménée</h3>
+                        <p>Andouille, pomme de terre poêlées, compotée d'oignons</p>
+                        <div class="product-price">7000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/4307da89-e6b7-44ae-998c-e89272c4d754">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La complète" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La complète">
+                    <div class="product-info">
+                        <h3>La complète</h3>
+                        <p>Jambon, Oeuf, emmental</p>
+                        <div class="product-price">4900F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/4307da89-e6b7-44ae-998c-e89272c4d754">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La rennaise" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La rennaise">
+                    <div class="product-info">
+                        <h3>La rennaise</h3>
+                        <p>Saucisse, emmental, oeuf</p>
+                        <div class="product-price">5500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/4307da89-e6b7-44ae-998c-e89272c4d754">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La pont l'abbé" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La pont l'abbé">
+                    <div class="product-info">
+                        <h3>La pont l'abbé</h3>
+                        <p>Ecrevisses sautées à l'ail, crème fraiche</p>
+                        <div class="product-price">9500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/4307da89-e6b7-44ae-998c-e89272c4d754">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La fouesnant" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La fouesnant">
+                    <div class="product-info">
+                        <h3>La fouesnant</h3>
+                        <p>Jambon cru, crème fraiche, parmesan et noix</p>
+                        <div class="product-price">7500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/4307da89-e6b7-44ae-998c-e89272c4d754">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La quimpéroise" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La quimpéroise">
+                    <div class="product-info">
+                        <h3>La quimpéroise</h3>
+                        <p>Emmental, crème fraiche, pomme de terre, jambon ou poulet</p>
+                        <div class="product-price">6900F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/4307da89-e6b7-44ae-998c-e89272c4d754">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La brestoise" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La brestoise">
+                    <div class="product-info">
+                        <h3>La brestoise</h3>
+                        <p>Saumon fumé, crème fraiche citronnée et ciboulette</p>
+                        <div class="product-price">7500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/4307da89-e6b7-44ae-998c-e89272c4d754">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La abidjanaise" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La abidjanaise">
+                    <div class="product-info">
+                        <h3>L'abidjanaise</h3>
+                        <p>Fricassé d'escargot, tomates, oignons, piment</p>
+                        <div class="product-price">8500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/4307da89-e6b7-44ae-998c-e89272c4d754">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La relecquoise" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La relecquoise">
+                    <div class="product-info">
+                        <h3>La relecquoise</h3>
+                        <p>Steak haché, concassé de tomates, oeuf, emmental</p>
+                        <div class="product-price">7500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/4307da89-e6b7-44ae-998c-e89272c4d754">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La vannetaise" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La vannetaise">
+                    <div class="product-info">
+                        <h3>La vannetaise</h3>
+                        <p>poitrine, jambon cru, reblochon, pomme de terre, oignons</p>
+                        <div class="product-price">8500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La pont aven" data-category="galettes">
+                    <img src="img/galette.png" class="product-image" alt="La pont aven">
+                    <div class="product-info">
+                        <h3>La pont aven</h3>
+                        <p>Saumon fumé, fondue de poireaux, chèvre</p>
+                        <div class="product-price">8500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/4307da89-e6b7-44ae-998c-e89272c4d754">Commander🛒</a></button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="category-section" data-category="crepes">
+            <h2 class="plats">🥞 <span>Nos crêpes</span></h2>
+            <div class="products-grid">
+                <div class="product-card" data-name="Crêpe beurre sucré" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="Crêpe beurre sucré">
+                    <div class="product-info">
+                        <h3>Crêpe beurre sucré</h3>
+                        <p>Une délicieuse crêpe traditionnelle</p>
+                        <div class="product-price">3500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La Merlin l'enchanteur" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="La Merlin l'enchanteur">
+                    <div class="product-info">
+                        <h3>La Merlin l'enchanteur</h3>
+                        <p>Bananes poêlées, sauce chocolat, chantilly</p>
+                        <div class="product-price">4500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La Roi Arthur" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="La Roi Arthur">
+                    <div class="product-info">
+                        <h3>La Roi Arthur</h3>
+                        <p>Chocolat, amandes grillées et chantilly</p>
+                        <div class="product-price">4500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La Perceval" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="La Perceval">
+                    <div class="product-info">
+                        <h3>La Perceval</h3>
+                        <p>Chocolat blanc, chocolat noir</p>
+                        <div class="product-price">4500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La Conan" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="La Conan">
+                    <div class="product-info">
+                        <h3>La Conan</h3>
+                        <p>Miel, jus de citron et sorbet poire</p>
+                        <div class="product-price">5500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Lancelot" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="Lancelot">
+                    <div class="product-info">
+                        <h3>Lancelot</h3>
+                        <p>Mélange de fruits rouges, sauce chocolat et glace vanille</p>
+                        <div class="product-price">5500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La fée Morgane" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="La fée Morgane">
+                    <div class="product-info">
+                        <h3>La fée Morgane</h3>
+                        <p>Nougat glacé, coulis de framboise</p>
+                        <div class="product-price">6500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La Bécassine" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="La Bécassine">
+                    <div class="product-info">
+                        <h3>La Bécassine</h3>
+                        <p>Chocolat maison, banane, noix de coco râpée</p>
+                        <div class="product-price">4900F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La Druide" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="La Druide">
+                    <div class="product-info">
+                        <h3>La Druide</h3>
+                        <p>Ananas, caramel beurre salé maison, glace vanille, chantilly</p>
+                        <div class="product-price">4900F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La Barbe Bleue" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="La Barbe Bleue">
+                    <div class="product-info">
+                        <h3>La Barbe Bleue</h3>
+                        <p>Crème de marron, crème fraîche, noix, amandes grillées et glace vanille</p>
+                        <div class="product-price">5900F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La Mamie Huguette" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="La Mamie Huguette">
+                    <div class="product-info">
+                        <h3>La Mamie Huguette</h3>
+                        <p>Pommes poêlées, caramel beurre salé, glace vanille</p>
+                        <div class="product-price">6900F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La Duchesse Anne" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="La Duchesse Anne">
+                    <div class="product-info">
+                        <h3>La Duchesse Anne</h3>
+                        <p>Frangipane, poire, chocolat, glace chocolat ou vanille</p>
+                        <div class="product-price">6500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La Tabarly" data-category="crepes">
+                    <img src="img/crepe.png" class="product-image" alt="La Tabarly">
+                    <div class="product-info">
+                        <h3>La Tabarly</h3>
+                        <p>Mangue, coulis de fruit de la passion, glace vanille et son caramel maison</p>
+                        <div class="product-price">6500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-section" data-category="glaces">
+            <h2 class="plats">🍦 <span>Nos Glaces</span></h2>
+            <div class="products-grid">
+                <div class="product-card" data-name="Glace vanille" data-category="glaces">
+                    <img src="img/glace.png" class="product-image" alt="Glace">
+                    <div class="product-info">
+                        <h3>Glace vanille</h3>
+                        <p>Délicieuse glace artisanale</p>
+                        <div class="product-price">2500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="La Belle Hélène" data-category="glaces">
+                    <img src="img/glace.png" class="product-image" alt="La Belle Hélène">
+                    <div class="product-info">
+                        <h3>La Belle Hélène</h3>
+                        <p>2 boules vanille, chocolat chaud, chantilly</p>
+                        <div class="product-price">5000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Oursant" data-category="glaces">
+                    <img src="img/glace.png" class="product-image" alt="Oursant">
+                    <div class="product-info">
+                        <h3>Oursant</h3>
+                        <p>2 boules vanille, chocolat caramel beurre salé maison, chantilly</p>
+                        <div class="product-price">5500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Breizh" data-category="glaces">
+                    <img src="img/glace.png" class="product-image" alt="Breizh">
+                    <div class="product-info">
+                        <h3>Breizh</h3>
+                        <p>2 boules vanille, poire, chocolat chaud, chantilly</p>
+                        <div class="product-price">5500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Kouign" data-category="glaces">
+                    <img src="img/glace.png" class="product-image" alt="Kouign">
+                    <div class="product-info">
+                        <h3>Kouign</h3>
+                        <p>2 boules banane, coulis de fraise, chantilly</p>
+                        <div class="product-price">6500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Crozon" data-category="glaces">
+                    <img src="img/glace.png" class="product-image" alt="Crozon">
+                    <div class="product-info">
+                        <h3>Crozon</h3>
+                        <p>2 boules chocolat, chocolat chaud, chantilly</p>
+                        <div class="product-price">5500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Molène" data-category="glaces">
+                    <img src="img/glace.png" class="product-image" alt="Molène">
+                    <div class="product-info">
+                        <h3>Molène</h3>
+                        <p>2 boules vanille, caramel beurre salé maison, banane, chantilly</p>
+                        <div class="product-price">5500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="desserts-category">
+            <div class="category-section" data-category="desserts">
+            <h2 class="plats">🍰 <span>Nos Desserts</span></h2>
+            <div class="products-grid">
+                <div class="product-card" data-name="Assiette de mini-desserts à partager" data-category="desserts">
+                    <img src="img/dessert.png" class="product-image" alt="Assiette de mini-desserts à partager">
+                    <div class="product-info">
+                        <h3>Assiette de mini-desserts à partager</h3>
+                        <p>Mini crêpes (2 chocolat noir, 2 caramel beurre salé, 2 beurre sucré)</p>
+                        <div class="product-price">F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Far breton nature" data-category="desserts">
+                    <img src="img/dessert.png" class="product-image" alt="Far breton nature">
+                    <div class="product-info">
+                        <h3>Far breton nature</h3>
+                        <p></p>
+                        <div class="product-price">4500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Gâteau au caramel beurre salé" data-category="desserts">
+                    <img src="img/dessert.png" class="product-image" alt="Gâteau au caramel beurre salé">
+                    <div class="product-info">
+                        <h3>Gâteau au caramel beurre salé</h3>
+                        <p></p>
+                        <div class="product-price">4500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Assiette gourmande bretonne" data-category="desserts">
+                    <img src="img/dessert.png" class="product-image" alt="Assiette gourmande bretonne">
+                    <div class="product-info">
+                        <h3>Assiette gourmande bretonne</h3>
+                        <p>Assortiment de 3 mini-desserts (mini crêpes, far, gâteau breton)</p>
+                        <div class="product-price">6500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Pamplemousse avec glace vanille et caramel maison" data-category="desserts">
+                    <img src="img/dessert.png" class="product-image" alt="Pamplemousse avec glace vanille et caramel maison">
+                    <div class="product-info">
+                        <h3>Pamplemousse avec glace vanille et caramel maison</h3>
+                        <p></p>
+                        <div class="product-price">7500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Café gourmand / Thé gourmand / Chocolat gourmand" data-category="desserts">
+                    <img src="img/dessert.png" class="product-image" alt="Café gourmand / Thé gourmand / Chocolat gourmand">
+                    <div class="product-info">
+                        <h3>Café gourmand / Thé gourmand / Chocolat gourmand</h3>
+                        <p></p>
+                        <div class="product-price">5500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+            </div>    
+        </div>
+
+        <div class="boissons-category">
+            <div class="category-section" data-category="boissons">
+            <h2 class="plats">🍰 <span>Nos Boissons</span></h2>
+            <div class="products-grid">
+                <div class="product-card" data-name="Alcool - Kir breton" data-category="boissons">
+                <img src="img/alcools.png" class="product-image" alt="Alcool - Kir breton">
+                    <div class="product-info">
+                        <h3>Alcool - Kir breton</h3>
+                        <p></p>
+                        <div class="product-price">4000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Alcool - Jack Daniel’s / Johnny Red" data-category="boissons">
+                    <img src="img/alcools.png" class="product-image" alt="Alcool - Jack Daniel’s / Johnny Red">
+                    <div class="product-info">
+                        <h3>Alcool - Jack Daniel’s / Johnny Red</h3>
+                        <p></p>
+                        <div class="product-price">4500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Alcool - Chivas / Johnny Black" data-category="boissons">
+                    <img src="img/alcools.png" class="product-image" alt="Alcool - Chivas / Johnny Black">
+                    <div class="product-info">
+                        <h3>Alcool - Chivas / Johnny Black</h3>
+                        <p></p>
+                        <div class="product-price">5000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Alcool - Rhum, vodka, gin, pastis, martini" data-category="boissons">
+                    <img src="img/alcools.png" class="product-image" alt="Alcool - Rhum, vodka, gin, pastis, martini">
+                    <div class="product-info">
+                        <h3>Alcool - Rhum, vodka, gin, pastis, martini</h3>
+                        <p></p>
+                        <div class="product-price">5000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Alcool - Ballon de vin" data-category="boissons">
+                    <img src="img/alcools.png" class="product-image" alt="Alcool - Ballon de vin">
+                    <div class="product-info">
+                        <h3>Alcool - Ballon de vin</h3>
+                        <p></p>
+                        <div class="product-price">4000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Bière - Bières locales" data-category="boissons">
+                    <img src="img/biere.png" class="product-image" alt="Bière - Bières locales">
+                    <div class="product-info">
+                        <h3>Bière - Bières locales</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Bière - Bières importées" data-category="boissons">
+                    <img src="img/biere.png" class="product-image" alt="Bière - Bières importées">
+                    <div class="product-info">
+                        <h3>Bière - Bières importées</h3>
+                        <p></p>
+                        <div class="product-price">3500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Cidre - La bolée" data-category="boissons">
+                    <img src="img/cidre.png" class="product-image" alt="Cidre - La bolée">
+                    <div class="product-info">
+                        <h3>Cidre - La bolée</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Cidre - bouteille brut ou doux" data-category="boissons">
+                    <img src="img/cidre.png" class="product-image" alt="Cidre - bouteille brut ou doux">
+                    <div class="product-info">
+                        <h3>Cidre - bouteille brut ou doux</h3>
+                        <p></p>
+                        <div class="product-price">9900F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Sans alcool - Coca, Fanta, Sprite, Orangina" data-category="boissons">
+                    <img src="img/cidre.png" class="product-image" alt="Sans alcool - Coca, Fanta, Sprite, Orangina">
+                    <div class="product-info">
+                        <h3>Sans alcool - Coca, Fanta, Sprite, Orangina</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Sans alcool - Red Bull" data-category="boissons">
+                    <img src="img/soda.png" class="product-image" alt="Sans alcool - Red Bull">
+                    <div class="product-info">
+                        <h3>Sans alcool - Red Bull</h3>
+                        <p></p>
+                        <div class="product-price">3500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Sans alcool - Jus de fruits" data-category="boissons">
+                    <img src="img/soda.png" class="product-image" alt="Sans alcool - Jus de fruits">
+                    <div class="product-info">
+                        <h3>Sans alcool - Jus de fruits</h3>
+                        <p></p>
+                        <div class="product-price">2500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Sans alcool - Cocktail" data-category="boissons">
+                    <img src="img/soda.png" class="product-image" alt="Sans alcool - Cocktail">
+                    <div class="product-info">
+                        <h3>Sans alcool - Cocktail</h3>
+                        <p></p>
+                        <div class="product-price">3500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - café" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - café">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - café</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - thé" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - thé">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - thé</h3>
+                        <p></p>
+                        <div class="product-price">2500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - chocolat chaud" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - chocolat chaud">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - chocolat chaud</h3>
+                        <p></p>
+                        <div class="product-price">3500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Cappuccino" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Cappuccino">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Cappuccino</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Expresso" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Expresso">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Expresso</h3>
+                        <p></p>
+                        <div class="product-price">1500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Café allongé" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Café allongé">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Café allongé</h3>
+                        <p></p>
+                        <div class="product-price">1500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Chocolat chaud maison" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Chocolat chaud maison">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Chocolat chaud maison</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Caramel latte" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Caramel latte">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Caramel latte</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Macchiato" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Macchiato">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Macchiato</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Chocolat viennois" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Chocolat viennois">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Chocolat viennois</h3>
+                        <p></p>
+                        <div class="product-price">2500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - café viennois" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - café viennois">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Café viennois</h3>
+                        <p></p>
+                        <div class="product-price">2500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Thé à la menthe" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Thé à la menthe">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Thé à la menthe</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Thé sachet" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Thé sachet">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Thé sachet</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Thé infusions" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Thé infusions">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Thé infusions</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Sucre bâton" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Sucre bâton">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Sucre bâton</h3>
+                        <p></p>
+                        <div class="product-price">1000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons chaudes - Tasse de lait" data-category="boissons">
+                    <img src="img/chaud.png" class="product-image" alt="Boissons chaudes - Tasse de lait">
+                    <div class="product-info">
+                        <h3>Boissons chaudes - Tasse de lait</h3>
+                        <p></p>
+                        <div class="product-price">1000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons froides - Jus de pastèque" data-category="boissons">
+                    <img src="img/cold.png" class="product-image" alt="Boissons froides - Jus de pastèque">
+                    <div class="product-info">
+                        <h3>Boissons froides - Jus de pastèque</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons froides - Jus de coco" data-category="boissons">
+                    <img src="img/cold.png" class="product-image" alt="Boissons froides - Jus de coco">
+                    <div class="product-info">
+                        <h3>Boissons froides - Jus de coco</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons froides - Eau d’orange" data-category="boissons">
+                    <img src="img/cold.png" class="product-image" alt="Boissons froides - Eau d’orange">
+                    <div class="product-info">
+                        <h3>Boissons froides - Eau d’orange</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons froides - Jus d’hibiscus" data-category="boissons">
+                    <img src="img/cold.png" class="product-image" alt="Boissons froides - Jus d’hibiscus">
+                    <div class="product-info">
+                        <h3>Boissons froides - Jus d’hibiscus</h3>
+                        <p></p>
+                        <div class="product-price">2000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons froides - Mangue, passion, ananas, curcuma Bubble tea" data-category="boissons">
+                    <img src="img/cold.png" class="product-image" alt="Boissons froides - Mangue, passion, ananas, curcuma Bubble tea">
+                    <div class="product-info">
+                        <h3>Boissons froides - Mangue, passion, ananas, curcuma Bubble tea</h3>
+                        <p></p>
+                        <div class="product-price">3000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons froides - Milkshake" data-category="boissons">
+                    <img src="img/cold.png" class="product-image" alt="Boissons froides - Milkshake">
+                    <div class="product-info">
+                        <h3>Boissons froides - Milkshake</h3>
+                        <p>fraise, banane, vanille, Oreo, fruits exotiques</p>
+                        <div class="product-price">3000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons froides - Frappuccino chocolat" data-category="boissons">
+                    <img src="img/cold.png" class="product-image" alt="Boissons froides - Frappuccino chocolat">
+                    <div class="product-info">
+                        <h3>Boissons froides - Frappuccino chocolat</h3>
+                        <p></p>
+                        <div class="product-price">3500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons froides - Frappuccino café" data-category="boissons">
+                    <img src="img/cold.png" class="product-image" alt="Boissons froides - Frappuccino café">
+                    <div class="product-info">
+                        <h3>Boissons froides - Frappuccino café</h3>
+                        <p></p>
+                        <div class="product-price">3500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons froides - Caramel" data-category="boissons">
+                    <img src="img/cold.png" class="product-image" alt="Boissons froides - Caramel">
+                    <div class="product-info">
+                        <h3>Boissons froides - Caramel</h3>
+                        <p></p>
+                        <div class="product-price">3500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons froides - Ice Tea" data-category="boissons">
+                    <img src="img/cold.png" class="product-image" alt="Boissons froides - Ice Tea">
+                    <div class="product-info">
+                        <h3>Boissons froides - Ice Tea</h3>
+                        <p></p>
+                        <div class="product-price">1000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Boissons froides - Kabisah" data-category="boissons">
+                    <img src="img/cold.png" class="product-image" alt="Boissons froides - Kabisah">
+                    <div class="product-info">
+                        <h3>Boissons froides - Kabisah</h3>
+                        <p></p>
+                        <div class="product-price">1000F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+            </div>    
+            </div>
+        
+        </div>
+
+        <div class="salades-category">
+            <div class="category-section" data-category="salades">
+            <h2 class="plats">🥗 <span>Nos Salades</span></h2>
+            <div class="products-grid">
+                <div class="product-card" data-name="Salades - Salade verte" data-category="salades">
+                <img src="img/salade.png" class="product-image" alt="Salades - Salade verte">
+                    <div class="product-info">
+                        <h3> Salades - Salade verte</h3>
+                        <p></p>
+                        <div class="product-price">2500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="salades - salade crudités" data-category="salades">
+                <img src="img/salade.png" class="product-image" alt="Salades - Salade crudités">
+                    <div class="product-info">
+                        <h3> Salades - Salade crudités</h3>
+                        <p></p>
+                        <div class="product-price">7500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Salades - Salade César" data-category="salades">
+                <img src="img/salade.png" class="product-image" alt="Salades - Salade César">
+                    <div class="product-info">
+                        <h3> Salades - Salade César</h3>
+                        <p>émincé de poulet, œuf, tomate, parmesan</p>
+                        <div class="product-price">9500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Salades - salade norvégienne" data-category="salades">
+                <img src="img/salade.png" class="product-image" alt="Salades - salade norvégienne">
+                    <div class="product-info">
+                        <h3> Salades - salade norvégienne</h3>
+                        <p>saumon fumé, sauce ciboulette, salade verte, tomate, toasts</p>
+                        <div class="product-price">9500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Salades - salade de chèvre" data-category="salades">
+                <img src="img/salade.png" class="product-image" alt="Salades - salade de chèvre">
+                    <div class="product-info">
+                        <h3> Salades - salade de chèvre</h3>
+                        <p>salade verte, chèvre chaud sur toast</p>
+                        <div class="product-price">9500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+        
+            </div>    
+            </div>
+        
+        </div>
+
+        <div class="plats-category">
+            <div class="category-section" data-category="plats">
+            <h2 class="plats">🍽️ <span>Nos Plats</span></h2>
+            <div class="products-grid">
+                <div class="product-card" data-name="Entrecôte de bœuf" data-category="plats">
+                <img src="img/plats.png" class="product-image" alt=" Entrecôte de bœuf">
+                    <div class="product-info">
+                        <h3> Entrecôte de bœuf</h3>
+                        <p></p>
+                        <div class="product-price">14900F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Un demi poulet" data-category="plats">
+                <img src="img/plats.png" class="product-image" alt=" Un demi poulet">
+                    <div class="product-info">
+                        <h3> Un demi poulet</h3>
+                        <p></p>
+                        <div class="product-price">12500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Tagliatelles carbonara" data-category="plats">
+                <img src="img/plats.png" class="product-image" alt="Tagliatelles carbonara">
+                    <div class="product-info">
+                        <h3> Tagliatelles carbonara</h3>
+                        <p></p>
+                        <div class="product-price">9500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Linguini au pesto et jambon cru" data-category="plats">
+                <img src="img/plats.png" class="product-image" alt="Linguini au pesto et jambon cru">
+                    <div class="product-info">
+                        <h3> Linguini au pesto et jambon cru</h3>
+                        <p></p>
+                        <div class="product-price">9500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Filet de mérou ou thon rouge mi-cuit" data-category="plats">
+                <img src="img/plats.png" class="product-image" alt="Filet de mérou ou thon rouge mi-cuit">
+                    <div class="product-info">
+                        <h3> Filet de mérou ou thon rouge mi-cuit</h3>
+                        <p></p>
+                        <div class="product-price">9500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-name="Carpaccio de dorade & thon" data-category="plats">
+                <img src="img/plats.png" class="product-image" alt="Carpaccio de dorade & thon">
+                    <div class="product-info">
+                        <h3> Carpaccio de dorade & thon</h3>
+                        <p></p>
+                        <div class="product-price">9500F</div>
+                        <button class="add-to-cart"><a href="https://buy.yango.com/offer/b1b8b98d-0bb5-4c7d-8ba4-d5fe3d1863a1">Commander🛒</a></button>
+                    </div>
+                </div>
+        
+            </div>    
+            </div>
+        
+        </div>
+
+    </section>
+
+    <section class="cta-section" id="apropos">
+        <h2>À Propos de nous...</h2>
+        <p>Nous avons fait le choix de recettes authentiques, pour satisfaire aussi bien les amateurs de douceurs sucrées que les amoureux de plats consistants. Chaque crêpe est réalisée à la commande, avec des ingrédients soigneusement sélectionnés.<br>Notre ambition est claire : <br> 👉 offrir une cuisine simple, bien faite, et un service rapide sans compromis sur la qualité !</p>
+        
+        <div class="resto-image">
+            <div class="resto-card">
+                <img src="img/cover3.jpg" class="product-image" alt="Restaurant">
+            </div>
+            <div class="resto-card">
+                <img src="img/cover9.png" class="product-image" alt="Restaurant">
+            </div>
+            <div class="resto-card">
+                <img src="img/couverture1.jpg" class="product-image" alt="Restaurant">
+            </div>
+            <div class="resto-card">
+                <img src="img/cover7.png" class="product-image" alt="Restaurant">
+            </div>
+            <div class="resto-card">
+                <img src="img/cover2.png" class="product-image" alt="Restaurant">
+            </div>
+            <div class="resto-card">
+                <img src="img/cover10.png" class="product-image" alt="Restaurant">
+            </div>
+        </div>
+    </section>
+
+    <div class="contact-section" id="contact">
+        <h2 class="contact-title">Contactez nous !</h2>
+
+        <div class="content">
+            <div class="info-card">
+                <h2>
+                    <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                    </svg>
+                    Localisation
+                </h2>
+                <div class="info-item">
+                    <h3>📍 Adresse</h3>
+                    <p> Pres de Notre Dame d'Afrique, Derriere la Station Total</p>
+                </div>
+                <div class="info-item">
+                    <h3>📞 Téléphone</h3>
+                    <p>+225 07 11 41 05 01</p>
+                    <p>+225 05 06 31 99 64</p>
+                    <p>+225 07 59 61 03 22</p>
+                </div>
+
+            </div>
+
+            <div class="info-card">
+                <h2>
+                    <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8z"/>
+                        <path d="M12.5 7H11v6l5.25 3.15.75-1.23-4.5-2.67z"/>
+                    </svg>
+                    Horaires d'ouverture
+                </h2>
+                <div class="horaires-grid">
+                    <div class="horaire-ligne">
+                        <span class="jour">Lundi</span>
+                        <span class="heures ferme">Fermé</span>
+                    </div>
+                    <div class="horaire-ligne">
+                        <span class="jour">Mardi</span>
+                        <span class="heures">12:00 - 14:30 | 18:30 - 22:30</span>
+                    </div>
+                    <div class="horaire-ligne">
+                        <span class="jour">Mercredi</span>
+                        <span class="heures">12:00 - 14:30 | 19:00 - 22:30</span>
+                    </div>
+                    <div class="horaire-ligne">
+                        <span class="jour">Jeudi</span>
+                        <span class="heures">12:00 - 14:30 | 19:00 - 22:30</span>
+                    </div>
+                    <div class="horaire-ligne">
+                        <span class="jour">Vendredi</span>
+                        <span class="heures">12:00 - 14:30 | 19:00 - 22:30</span>
+                    </div>
+                    <div class="horaire-ligne">
+                        <span class="jour">Samedi</span>
+                        <span class="heures">12:00 - 14:30 | 19:00 - 22:30</span>
+                    </div>
+                    <div class="horaire-ligne">
+                        <span class="jour">Dimanche</span>
+                        <span class="heures">12:00 - 14:30 | 19:00 - 22:30</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <h2>
+                    <svg class="icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20.5 3l-.16.03L15 5.1 9 3 3.36 4.9c-.21.07-.36.25-.36.48V20.5c0 .28.22.5.5.5l.16-.03L9 18.9l6 2.1 5.64-1.9c.21-.07.36-.25.36-.48V3.5c0-.28-.22-.5-.5-.5zM15 19l-6-2.11V5l6 2.11V19z"/>
+                    </svg>
+                    Notre emplacement
+                </h2>
+                <div class="map-wrapper">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3972.9309636354087!2d-3.9778779263868382!3d5.273454594704653!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1eec658261903%3A0xbd27cd5ce565d19f!2sLa%20Maison%20de%20la%20Cr%C3%AApe.!5e0!3m2!1sfr!2sci!4v1766301666837!5m2!1sfr!2sci" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 La Maison de la Crêpe - Tous droits réservés</p>
+        <p>📍 Abidjan, Côte d'Ivoire | 📞 +225 07 11 41 0501 | Developped by HUEHA</p>
+    </footer>
+ 
+    <script src="script 1.js"></script>
+</body>
+</html> 

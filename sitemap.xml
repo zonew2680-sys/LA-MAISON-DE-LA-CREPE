@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  
+  <!-- Page d'accueil principale -->
+  <url>
+    <loc>https://votredomaine.com/</loc>
+    <lastmod>2025-01-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Section Accueil -->
+  <url>
+    <loc>https://votredomaine.com/#accueil</loc>
+    <lastmod>2025-01-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Section Menu (TRÈS IMPORTANT pour un restaurant) -->
+  <url>
+    <loc>https://votredomaine.com/#menu</loc>
+    <lastmod>2025-01-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Section À Propos -->
+  <url>
+    <loc>https://votredomaine.com/#apropos</loc>
+    <lastmod>2025-01-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Section Contact -->
+  <url>
+    <loc>https://votredomaine.com/#contact</loc>
+    <lastmod>2025-01-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Page Menu complète -->
+  <url>
+    <loc>https://votredomaine.com/menu.html</loc>
+    <lastmod>2025-01-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Images principales avec leurs descriptions -->
+  <url>
+    <loc>https://votredomaine.com/</loc>
+    <image:image>
+      <image:loc>https://votredomaine.com/img/logo.png</image:loc>
+      <image:title>La Maison de la Crêpe Logo</image:title>
+      <image:caption>Logo officiel de La Maison de la Crêpe Abidjan</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://votredomaine.com/img/galette.png</image:loc>
+      <image:title>Galettes bretonnes authentiques</image:title>
+      <image:caption>Nos délicieuses galettes de blé noir</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://votredomaine.com/img/crepe.png</image:loc>
+      <image:title>Crêpes sucrées maison</image:title>
+      <image:caption>Crêpes sucrées préparées avec recettes bretonnes</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://votredomaine.com/img/glace.png</image:loc>
+      <image:title>Glaces artisanales</image:title>
+      <image:caption>Glaces et desserts glacés faits maison</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://votredomaine.com/img/dessert.png</image:loc>
+      <image:title>Desserts bretons</image:title>
+      <image:caption>Far breton et autres desserts traditionnels</image:caption>
+    </image:image>
+  </url>
+
+</urlset>

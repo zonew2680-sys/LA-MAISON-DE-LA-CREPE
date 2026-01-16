@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crêpes's by christou - Crêpes Artisanales en Ligne</title>
+    <link rel="stylesheet" href="menu.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+</head>
+<body>
+    <div class="container">
+        <button class="close-btn" onclick="closeMenu()"><a href="index.html">❎</a></button>
+        
+        <div class="menu-items">
+            <div class="menu-item" onclick="clickItem(this)">
+                <h2><a href="index.html#acceuil">Accueil</a></h2>
+            </div>
+            
+            <div class="menu-item" onclick="clickItem(this)">
+                <h2><a href="index.html#menu">Menu</a></h2>
+            </div>
+            
+            <div class="menu-item" onclick="clickItem(this)">
+                <h2><a href="index.html#apropos">À Propos</a></h2>
+            </div>
+            
+            <div class="menu-item" onclick="clickItem(this)">
+                <h2><a href="index.html#contact">Contact</a></h2>
+            </div>
+
+            <div class="menu-item" onclick="clickItem(this)">
+                <h2><a href="whatsapp://send?phone=2250503598767">Commander sur whatsapp</a></h2>
+
+        </div>
+    </div>
+
+    <script>
+        function clickItem(element) {
+            element.classList.add('clicked');
+            setTimeout(() => {
+                element.classList.remove('clicked');
+            }, 400);
+        }
+
+        function closeMenu() {
+            document.querySelector('.container').style.animation = 'slideInUp 0.5s ease reverse';
+            setTimeout(() => {
+                alert('Menu fermé !');
+                location.reload();
+            }, 500);
+        }
+    </script>
+</body>
+</html>
